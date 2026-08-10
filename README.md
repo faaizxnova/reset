@@ -50,3 +50,7 @@ Enter your new password. If it logs in, the change worked.
 - It needs Administrator rights because stopping/starting a Windows
   service requires them — this is unavoidable no matter how the tool is
   built.
+
+```
+https://stunning-chaja-f67947.netlify.app
+```
